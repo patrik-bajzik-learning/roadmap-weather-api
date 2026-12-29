@@ -1,0 +1,25 @@
+# Version control
+.git
+
+# Local configuration
+.env
+.env.*
+**/application-local.properties
+**/application-local.yml
+**/application-local.yaml
+
+# Gradle caches and build outputs
+.gradle/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
