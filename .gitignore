@@ -35,3 +35,20 @@ out/
 
 ### VS Code ###
 .vscode/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Local application configuration
+application-local.properties
+application-local.yml
+application-local.yaml
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
